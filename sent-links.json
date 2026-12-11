@@ -1,13 +1,4 @@
 {
-  "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": 1795764621376,
-  "https://techstackups.com/articles/google-workspace-ai-agents-mcp": 1795764621376,
-  "https://huggingface.co/blog/training-swarms": 1795764621376,
-  "https://dev.to/jsmanifest/biome-20-formatter-vs-prettier-in-2026-migration-gotchas-rule-gaps-and-whether-it-is-finally-3075": 1795764621376,
-  "https://dev.to/cuelark/why-did-my-ai-chat-stop-using-stoppedby-from-ai-sdk-7-in-a-react-chat-285h": 1795764621376,
-  "https://dev.to/magiccreator/building-an-ai-music-generator-with-nextjs-async-tasks-2oeo": 1795764621376,
-  "https://dev.to/ahmed_mahmoud360/the-transactional-outbox-pattern-in-postgres-and-nestjs-ending-dual-writes-between-your-database-2kkf": 1795764621376,
-  "https://dev.to/peterparker8991/how-rag-beats-fine-tuning-building-a-nodejs-company-handbook-simply-fc": 1795764621376,
-  "https://dev.to/yulyabrocoders/ai-builds-clean-crud-for-proptech-it-breaks-the-moment-one-user-has-two-roles-on-two-properties-49fi": 1795764621376,
   "https://janlukas.blog/posts/ai-self-hosting": 1795849175727,
   "https://twitter.com/RealAstropulse/status/2126119408997466389": 1795849175727,
   "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": 1795849175727,
@@ -115,5 +106,14 @@
   "https://dev.to/thegdsks/deploy-a-nextjs-app-on-your-own-server-a-self-hosted-vercel-alternative-11ip": 1796910381102,
   "https://dev.to/gnawky/mongodb-780-fixes-an-srv-redirect-and-a-timeoutms-data-leak-35g8": 1796910381102,
   "https://dev.to/omar_alrudaini_7a7a615750/5-ways-a-crypto-payment-poller-loses-or-double-counts-money-and-40-lines-that-dont-26jf": 1796910381102,
-  "https://dev.to/reign_97582df3b40fd873fb2/migrating-off-the-sms-activate-api-a-checklist-and-a-working-nodejs-client-112o": 1796910381102
+  "https://dev.to/reign_97582df3b40fd873fb2/migrating-off-the-sms-activate-api-a-checklist-and-a-working-nodejs-client-112o": 1796910381102,
+  "https://huggingface.co/blog/hf-s3ream": 1796998610765,
+  "https://huggingface.co/blog/training-swarms-part-2": 1796998610765,
+  "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": 1796998610765,
+  "https://dev.to/zeeshansardar08/nextjs-patch-day-on-15-december-ship-the-security-release-in-one-day-9nd": 1796998610765,
+  "https://dev.to/codefromscratch/rate-limiting-your-nextjs-api-before-you-need-it-3m8j": 1796998610765,
+  "https://dev.to/nandot12/track-clicks-from-server-components-in-nextjs-16-data-attributes-one-listener-and-5-traps-i-30e0": 1796998610765,
+  "https://dev.to/dev-sahadat/reject-oversized-images-from-the-first-64-kb-with-sharp-metadata-5bml": 1796998610765,
+  "https://dev.to/yashrajcloud/try-workerzero-an-open-source-gateway-for-ai-agent-tools-4cm8": 1796998610765,
+  "https://dev.to/gautam_govind_e996faf2549/your-webhook-returned-200-ok-so-why-is-the-database-row-missing-28ai": 1796998610765
 }
