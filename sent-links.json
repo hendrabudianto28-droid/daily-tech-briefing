@@ -1,13 +1,4 @@
 {
-  "https://janlukas.blog/posts/ai-self-hosting": 1795849175727,
-  "https://twitter.com/RealAstropulse/status/2126119408997466389": 1795849175727,
-  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": 1795849175727,
-  "https://dev.to/rahuldubey391/handling-disconnects-token-leaks-and-tool-calls-in-vercel-ai-sdk-4-odg": 1795849175727,
-  "https://dev.to/tarotfortunecards/why-prompt-only-guardrails-fail-in-production-building-a-deterministic-intent-router-fail-closed-2eel": 1795849175727,
-  "https://dev.to/hirodeath/do-more-client-boundaries-mean-more-javascript-comparing-one-entry-with-two-2ahm": 1795849175727,
-  "https://dev.to/arcvey/why-pure-llm-extraction-failed-for-bank-statement-pdfs-building-a-000-discrepancy-ram-only-578c": 1795849175727,
-  "https://dev.to/mohamedfares/webhook-retries-and-duplicate-whatsapp-order-alerts-an-idempotency-checklist-25n2": 1795849175727,
-  "https://dev.to/ashokramsi/one-typo-in-a-timezone-could-stop-every-scheduled-job-in-rerun-4a8o": 1795849175727,
   "https://malspark.com/blog/malicious-gguf-models-hugging-face": 1795933618077,
   "https://xinyadu.github.io/blog/claude-code-sabotage.html": 1795933618077,
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": 1795933618077,
@@ -115,5 +106,14 @@
   "https://dev.to/nandot12/track-clicks-from-server-components-in-nextjs-16-data-attributes-one-listener-and-5-traps-i-30e0": 1796998610765,
   "https://dev.to/dev-sahadat/reject-oversized-images-from-the-first-64-kb-with-sharp-metadata-5bml": 1796998610765,
   "https://dev.to/yashrajcloud/try-workerzero-an-open-source-gateway-for-ai-agent-tools-4cm8": 1796998610765,
-  "https://dev.to/gautam_govind_e996faf2549/your-webhook-returned-200-ok-so-why-is-the-database-row-missing-28ai": 1796998610765
+  "https://dev.to/gautam_govind_e996faf2549/your-webhook-returned-200-ok-so-why-is-the-database-row-missing-28ai": 1796998610765,
+  "https://openai.com/index/introducing-gpt-6-3-astra": 1797084558002,
+  "https://www.danshapiro.com/blog/2026/12/search-smuggling": 1797084558002,
+  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 1797084558002,
+  "https://dev.to/nandot12/lighthouse-13-on-a-nextjs-16-landing-page-8-fixes-i-measured-and-1-flag-that-made-it-worse-4ll2": 1797084558002,
+  "https://dev.to/vousmeevoyez/what-a-mib-costs-on-cloudflare-workers-about-100-to-200-ms-after-every-deploy-28hm": 1797084558002,
+  "https://dev.to/nwankwo_ernestonyebuchi_/gdpr-compliant-image-processing-in-the-browser-web-workers-g12": 1797084558002,
+  "https://dev.to/tabishhassan5121472/argon2-vs-bcrypt-tested-owasps-minimums-differ-17x-and-bcrypt-ignores-byte-73-acg": 1797084558002,
+  "https://dev.to/autocatsol/the-same-jwt-decodes-in-node-and-throws-in-the-browser-padding-alphabet-and-the-three-characters-20eo": 1797084558002,
+  "https://dev.to/tom_8d160ea57bf5c0395981d/a-file-read-stream-includes-its-end-byte-when-you-request-a-range-54la": 1797084558002
 }
