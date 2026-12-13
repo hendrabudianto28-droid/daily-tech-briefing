@@ -1,13 +1,4 @@
 {
-  "https://malspark.com/blog/malicious-gguf-models-hugging-face": 1795933618077,
-  "https://xinyadu.github.io/blog/claude-code-sabotage.html": 1795933618077,
-  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": 1795933618077,
-  "https://dev.to/cuelark/mid-conversation-system-reminders-with-claude-in-a-react-chat-the-ai-sdk-fix-that-keeps-them-in-4j73": 1795933618077,
-  "https://dev.to/tarotfortunecards/why-tailwind-v4s-translate-property-broke-our-22-card-interactive-fan-and-how-we-cut-draw-api-360m": 1795933618077,
-  "https://dev.to/arif_approvavisa/ping-indexnow-only-when-your-self-hosted-deploy-is-actually-live-1obc": 1795933618077,
-  "https://dev.to/tthanh2k6/i-turned-my-1587-skill-context-audit-into-a-zero-dependency-cli-mcp-diet-41bk": 1795933618077,
-  "https://dev.to/solacew31/nodejs-edtech-llm-summary-json-schema-with-bounded-review-reprocessing-13d6": 1795933618077,
-  "https://dev.to/pernilsson3147/signed-url-or-server-proxy-upload-object-storage-for-avatars-and-course-media-30ma": 1795933618077,
   "https://dev.to/benjiandai/we-watched-chatgpt-search-index-our-site-via-llmstxt-heres-the-architecture-server-logs-and-fig": 1796022443546,
   "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": 1796022443546,
   "https://dev.to/da_faq/build-a-rag-chatbot-platform-with-react-node-8am": 1796022443546,
@@ -115,5 +106,14 @@
   "https://dev.to/nwankwo_ernestonyebuchi_/gdpr-compliant-image-processing-in-the-browser-web-workers-g12": 1797084558002,
   "https://dev.to/tabishhassan5121472/argon2-vs-bcrypt-tested-owasps-minimums-differ-17x-and-bcrypt-ignores-byte-73-acg": 1797084558002,
   "https://dev.to/autocatsol/the-same-jwt-decodes-in-node-and-throws-in-the-browser-padding-alphabet-and-the-three-characters-20eo": 1797084558002,
-  "https://dev.to/tom_8d160ea57bf5c0395981d/a-file-read-stream-includes-its-end-byte-when-you-request-a-range-54la": 1797084558002
+  "https://dev.to/tom_8d160ea57bf5c0395981d/a-file-read-stream-includes-its-end-byte-when-you-request-a-range-54la": 1797084558002,
+  "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 1797164891000,
+  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": 1797164891000,
+  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": 1797164891000,
+  "https://dev.to/gowayfind/test-the-fetch-options-your-static-route-actually-sends-d33": 1797164891000,
+  "https://dev.to/sherotree/give-the-agent-the-existing-date-picker-not-a-homemade-calendar-grid-14p": 1797164891000,
+  "https://dev.to/snauzkd/show-dev-i-built-an-open-source-nextjs-15-directory-starter-powered-by-a-single-google-sheet-mit-4idc": 1797164891000,
+  "https://dev.to/manadgertech/mastra-workers-agent-work-that-survives-a-restart-2ad3": 1797164891000,
+  "https://dev.to/yehiaalzayet/settimeout-drift-20-ticks-of-50-ms-took-1400-ms-8lc": 1797164891000,
+  "https://dev.to/vikashkrpal/test-robotstxt-in-ci-a-dependency-free-node-script-that-fails-when-a-rule-blocks-a-page-you-need-dm6": 1797164891000
 }
