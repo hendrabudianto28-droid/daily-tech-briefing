@@ -1,13 +1,4 @@
 {
-  "https://dev.to/benjiandai/we-watched-chatgpt-search-index-our-site-via-llmstxt-heres-the-architecture-server-logs-and-fig": 1796022443546,
-  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": 1796022443546,
-  "https://dev.to/da_faq/build-a-rag-chatbot-platform-with-react-node-8am": 1796022443546,
-  "https://dev.to/ahmed_mahmoud360/speculation-rules-in-nextjs-prerendering-hard-navigations-without-breaking-analytics-or-csp--1b46": 1796022443546,
-  "https://dev.to/mwmdgmb/tanstack-query-websocket-in-react-typed-live-updates-120i": 1796022443546,
-  "https://dev.to/aardnsyhs/your-nextjs-deployment-passed-here-is-what-it-did-not-verify-o45": 1796022443546,
-  "https://dev.to/nestjs/how-to-build-a-booking-system-in-nodejs-with-nestjs-preventing-double-bookings-5b27": 1796022443546,
-  "https://dev.to/israr-kundi/nodejs-20-decommissioned-fix-firebase-deploy-8bd": 1796022443546,
-  "https://dev.to/linkbe/how-to-count-unique-visitors-without-cookies-with-code-49kh": 1796022443546,
   "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": 1796137467120,
   "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": 1796137467120,
   "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": 1796137467120,
@@ -115,5 +106,14 @@
   "https://dev.to/snauzkd/show-dev-i-built-an-open-source-nextjs-15-directory-starter-powered-by-a-single-google-sheet-mit-4idc": 1797164891000,
   "https://dev.to/manadgertech/mastra-workers-agent-work-that-survives-a-restart-2ad3": 1797164891000,
   "https://dev.to/yehiaalzayet/settimeout-drift-20-ticks-of-50-ms-took-1400-ms-8lc": 1797164891000,
-  "https://dev.to/vikashkrpal/test-robotstxt-in-ci-a-dependency-free-node-script-that-fails-when-a-rule-blocks-a-page-you-need-dm6": 1797164891000
+  "https://dev.to/vikashkrpal/test-robotstxt-in-ci-a-dependency-free-node-script-that-fails-when-a-rule-blocks-a-page-you-need-dm6": 1797164891000,
+  "https://api-docs.deepseek.com/zh-cn/updates": 1797254014068,
+  "https://dev.to/jon_bonnette_884670c834b5/http-524-truncated-json-and-hidden-token-bloat-debugging-cyber-suffixes-vs-uncensored--9ff": 1797254014068,
+  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety": 1797254014068,
+  "https://dev.to/nandot12/deploy-a-nextjs-16-static-export-to-netlify-redirects-headers-and-a-real-404-6-traps-i-tested-3205": 1797254014068,
+  "https://dev.to/reggiepdev/lock-down-a-nextjs-headless-cms-site-for-0-strict-csp-frame-ancestors-spoof-proof-ip-rate-1bpl": 1797254014068,
+  "https://dev.to/anders_lee_28dbcc2fd8e034/a-cookie-cut-at-255-characters-took-down-pages-in-my-nextjs-app-but-only-for-some-cyrillic-links-1o": 1797254014068,
+  "https://dev.to/zsjd666/make-your-ai-api-client-survive-real-networks-timeouts-retries-rate-limits-and-circuit-breakers-136j": 1797254014068,
+  "https://dev.to/sunnatulla_dev/serializable-plan-limits-turned-away-16-of-20-new-users-on-an-empty-table-2h16": 1797254014068,
+  "https://dev.to/daniel_pertu/a-chargeback-is-not-a-refund-our-commission-reversal-only-listened-for-one-of-the-two-stripe-events-2gil": 1797254014068
 }
