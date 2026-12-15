@@ -1,13 +1,4 @@
 {
-  "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": 1796137467120,
-  "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": 1796137467120,
-  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": 1796137467120,
-  "https://dev.to/nandot12/nextjs-16-sitemapts-and-robotsts-nan-urls-a-lastmod-that-changes-every-request-and-4-more-5c2j": 1796137467120,
-  "https://dev.to/kausarraza/nextjs-hot-reload-not-working-in-docker-i-tested-8-setups-31j": 1796137467120,
-  "https://dev.to/nilesharma0108/vercel-functions-pricing-in-2026-active-cpu-memory-invocations-and-plans-2gnm": 1796137467120,
-  "https://dev.to/getversyka/node-20-is-gone-from-github-actions-runners-heres-every-action-version-that-stopped-with-it-5217": 1796137467120,
-  "https://dev.to/amorizz/node-pg-poolquery-reconnects-after-every-query-error-32hj": 1796137467120,
-  "https://dev.to/cryptostrapon/your-npmrc-says-ignore-scripts-the-repos-npmrc-wins-3j3": 1796137467120,
   "https://techcrunch.com/2026/12/02/the-demand-for-frontier-intelligence": 1796244685551,
   "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens": 1796244685551,
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": 1796244685551,
@@ -115,5 +106,14 @@
   "https://dev.to/anders_lee_28dbcc2fd8e034/a-cookie-cut-at-255-characters-took-down-pages-in-my-nextjs-app-but-only-for-some-cyrillic-links-1o": 1797254014068,
   "https://dev.to/zsjd666/make-your-ai-api-client-survive-real-networks-timeouts-retries-rate-limits-and-circuit-breakers-136j": 1797254014068,
   "https://dev.to/sunnatulla_dev/serializable-plan-limits-turned-away-16-of-20-new-users-on-an-empty-table-2h16": 1797254014068,
-  "https://dev.to/daniel_pertu/a-chargeback-is-not-a-refund-our-commission-reversal-only-listened-for-one-of-the-two-stripe-events-2gil": 1797254014068
+  "https://dev.to/daniel_pertu/a-chargeback-is-not-a-refund-our-commission-reversal-only-listened-for-one-of-the-two-stripe-events-2gil": 1797254014068,
+  "https://openai.com/index/dynamic-weird-machine-programming": 1797361214098,
+  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797361214098,
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1797361214098,
+  "https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl": 1797361214098,
+  "https://dev.to/geopulse_research/nextjs-app-router-fix-ai-crawler-rendering-in-2026-5ekg": 1797361214098,
+  "https://dev.to/chloe_chen/stop-using-motionreact-for-transitions-tailwind-already-handles-hc8": 1797361214098,
+  "https://dev.to/john_doe_1d1caee4c77f76a0/index-a-docs-folder-and-search-it-by-meaning-in-about-40-lines-of-node-31cl": 1797361214098,
+  "https://dev.to/pricedodds/odds-api-websocket-in-nodejs-resume-a-dropped-stream-without-missing-prices-2oec": 1797361214098,
+  "https://dev.to/mhmdfaresaffiliate/designing-a-fallback-path-when-the-whatsapp-api-is-down-4m7k": 1797361214098
 }
