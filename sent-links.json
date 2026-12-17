@@ -1,13 +1,4 @@
 {
-  "https://techcrunch.com/2026/12/02/the-demand-for-frontier-intelligence": 1796244685551,
-  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens": 1796244685551,
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": 1796244685551,
-  "https://nextjs.org/blog/next-16-5": 1796244685551,
-  "https://dev.to/tamizuddin/mastering-nextjs-server-side-caching-advanced-patterns-for-data-routes-and-revalidation-55pi": 1796244685551,
-  "https://dev.to/arnav20007/why-i-built-a-100-client-side-ats-resume-checker-no-login-no-paywall-open-source-1f42": 1796244685551,
-  "https://dev.to/yasin_ugun_7a7722b9a4f9d/how-i-built-a-local-first-ai-os-on-windows-using-nodejs-24-nodesqlite-fts5-and-sqlite-vec-1dho": 1796244685551,
-  "https://dev.to/guiadeti/nodejs-preve-correcoes-de-seguranca-para-as-linhas-22x-24x-e-26x-3eg3": 1796244685551,
-  "https://dev.to/jourdanlaik/how-to-add-license-keys-to-an-electron-app-4ckl": 1796244685551,
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": 1796344112072,
   "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom": 1796344112072,
   "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate": 1796344112072,
@@ -124,5 +115,14 @@
   "https://dev.to/gowayfind/wait-for-the-scheduler-in-hydration-tests-2n69": 1797420293479,
   "https://dev.to/codehermit/nodejss-9-december-security-fixes-what-they-need-and-how-to-check-122a": 1797420293479,
   "https://dev.to/yehiaalzayet/json-numbers-lose-precision-silently-ids-above-253-1igj": 1797420293479,
-  "https://dev.to/tony133/fastify-plugins-and-encapsulation-explained-from-scratch-36b2": 1797420293479
+  "https://dev.to/tony133/fastify-plugins-and-encapsulation-explained-from-scratch-36b2": 1797420293479,
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": 1797484226466,
+  "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model": 1797484226466,
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive": 1797484226466,
+  "https://dev.to/aosa_agency/serving-markdown-and-llmstxt-on-a-static-nextjs-site-with-981-pages-2cj6": 1797484226466,
+  "https://dev.to/try_relia/nextjs-hydration-mismatch-error-causes-and-fixes-ihj": 1797484226466,
+  "https://dev.to/guiadeti/pixel-leva-interfaces-graficas-ao-terminal-com-react-e-rust-jp0": 1797484226466,
+  "https://dev.to/shipstackai/how-much-memory-does-an-idle-node-process-use-rss-and-heap-tell-different-stories-3fnl": 1797484226466,
+  "https://dev.to/thedarkartist/typst-instead-of-headless-chrome-1j6k": 1797484226466,
+  "https://dev.to/laxmi_narayana_e2a22268e9/building-a-memory-enabled-customer-support-agent-with-groq-and-hindsight-ocl": 1797484226466
 }
