@@ -1,13 +1,4 @@
 {
-  "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": 1796453368616,
-  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": 1796453368616,
-  "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": 1796453368616,
-  "https://dev.to/hirodeath/distinguishing-nextjs-16-caches-with-responses-and-origin-request-counts-33nf": 1796453368616,
-  "https://dev.to/_6d423a7ceb19e0f5370c8/how-i-built-a-marketplace-listing-generator-with-nextjs-and-deepseek-4n8a": 1796453368616,
-  "https://dev.to/falconstudiodev/building-an-editorial-real-estate-site-with-nextjs-16-keystatic-and-tailwind-4-no-database-53ld": 1796453368616,
-  "https://dev.to/yunkhngn/implementing-robust-background-job-architecture-with-nodejs-redis-and-bullmq-1khp": 1796453368616,
-  "https://dev.to/spleyapp/shopify-dec-8-allowedsources-jan-1-2027-expiring-offline-tokens-stopping-concurrent-webhook-1o46": 1796453368616,
-  "https://dev.to/rivenor85/nodejs-realtime-token-rotation-4-retention-rules-for-quiz-and-fleet-dashboards-59l7": 1796453368616,
   "https://openai.com/index/joint-statement-recent-advances-cryptography": 1796539029910,
   "https://microsoft.ai/news/mai-transcribe-2-5": 1796539029910,
   "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": 1796539029910,
@@ -131,5 +122,14 @@
   "https://dev.to/riaj53/why-opengraph-link-previews-break-on-whatsapp-x-linkedin-2026-size-guide-free-og-studio-236n": 1797654722590,
   "https://dev.to/starspiregavren48/nodejs-export-consent-with-4-audit-gates-per-category-data-checks-17nn": 1797654722590,
   "https://dev.to/donovanpierce4012/how-to-verify-saas-account-email-ownership-in-nodejs-settings-1672": 1797654722590,
-  "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way": 1797654722590
+  "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way": 1797654722590,
+  "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026": 1797740188540,
+  "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": 1797740188540,
+  "https://github.com/the-shop/mitnc": 1797740188540,
+  "https://dev.to/cygaco/fixing-flaky-playwright-tests-and-hydration-races-in-nextjs-16-before-launch-1b74": 1797740188540,
+  "https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a": 1797740188540,
+  "https://dev.to/agentwrightapp/let-users-upload-pdfs-to-your-claude-agent-base64-or-the-files-api-size-limits-token-costs-and-18fl": 1797740188540,
+  "https://dev.to/elena_zitha_anbo/why-curl-4-shows-your-proxy-ip-while-nodejs-and-chrome-still-leak-over-ipv6-happy-eyeballs--3ah0": 1797740188540,
+  "https://dev.to/spandan2106/scaling-chat-z-turning-a-basic-chat-app-into-a-resilient-backend-system-1li3": 1797740188540,
+  "https://dev.to/ostro_js/introducing-ostrojs-2x-a-typescript-first-mvc-framework-for-nodejs-22-35jd": 1797740188540
 }
