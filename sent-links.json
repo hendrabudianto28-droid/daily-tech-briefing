@@ -1,13 +1,4 @@
 {
-  "https://openai.com/index/joint-statement-recent-advances-cryptography": 1796539029910,
-  "https://microsoft.ai/news/mai-transcribe-2-5": 1796539029910,
-  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": 1796539029910,
-  "https://dev.to/jsmanifest/nextjs-16-unstablerootparams-in-2026-accessing-layout-params-deep-in-the-tree-without-prop-3ned": 1796539029910,
-  "https://dev.to/stormedo/vercel-cron-on-the-hobby-plan-cron-jobs-vs-schedules-42kl": 1796539029910,
-  "https://dev.to/tirumala_rao_42902c822616/code-audit-for-an-ai-built-app-what-the-report-should-contain-5bal": 1796539029910,
-  "https://dev.to/vit_anhnguyn_c77b8dbe2/building-a-zero-trust-discord-license-key-bot-in-discordjs-v14-hmac-sha256-webhooks-seat-caps--5hlc": 1796539029910,
-  "https://dev.to/hwpgsd503817/property-saas-error-tracking-api-sentry-nodejs-grouping-and-3-alerting-limits-2mb5": 1796539029910,
-  "https://dev.to/urbandonovan1576/nodejs-email-service-4-checks-for-domain-suppression-and-bounce-tracking-262b": 1796539029910,
   "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": 1796627291997,
   "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796627291997,
   "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": 1796627291997,
@@ -131,5 +122,14 @@
   "https://dev.to/agentwrightapp/let-users-upload-pdfs-to-your-claude-agent-base64-or-the-files-api-size-limits-token-costs-and-18fl": 1797740188540,
   "https://dev.to/elena_zitha_anbo/why-curl-4-shows-your-proxy-ip-while-nodejs-and-chrome-still-leak-over-ipv6-happy-eyeballs--3ah0": 1797740188540,
   "https://dev.to/spandan2106/scaling-chat-z-turning-a-basic-chat-app-into-a-resilient-backend-system-1li3": 1797740188540,
-  "https://dev.to/ostro_js/introducing-ostrojs-2x-a-typescript-first-mvc-framework-for-nodejs-22-35jd": 1797740188540
+  "https://dev.to/ostro_js/introducing-ostrojs-2x-a-typescript-first-mvc-framework-for-nodejs-22-35jd": 1797740188540,
+  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": 1797828289511,
+  "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": 1797828289511,
+  "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": 1797828289511,
+  "https://dev.to/aloftwatch/how-we-cut-cloudflare-workers-free-tier-503-cpu-errors-by-95-on-a-1224-page-nextjs-15-app-fj9": 1797828289511,
+  "https://dev.to/nandot12/server-actions-forms-in-nextjs-16-fields-that-go-blank-a-redirect-that-never-fires-and-5-more-1ldf": 1797828289511,
+  "https://dev.to/doyzfin/why-ai-coding-tools-drift-your-ui-by-screen-5-and-the-116-line-designmd-that-stops-it-9h3": 1797828289511,
+  "https://dev.to/maritonx/five-security-bugs-my-self-review-found-that-your-app-probably-has-too-29kp": 1797828289511,
+  "https://dev.to/longwaveailab/we-audited-our-own-ai-harness-after-59-days-what-actually-catches-slop-in-pure-nodejs-4jpj": 1797828289511,
+  "https://dev.to/sandrosd/postgres-connection-limit-why-a-second-worker-breaks-jobs-42ik": 1797828289511
 }
