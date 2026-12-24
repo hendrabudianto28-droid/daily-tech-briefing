@@ -1,13 +1,4 @@
 {
-  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": 1796812051054,
-  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand": 1796812051054,
-  "https://huggingface.co/blog/allenai/specter3": 1796812051054,
-  "https://dev.to/evolred/core-web-vitals-in-2026-what-actually-moves-the-needle-5a3o": 1796812051054,
-  "https://dev.to/viryber_x_91014d878707633/how-i-built-a-7-category-living-ai-memory-vault-with-postgresql-pgvector-to-fix-context-rot-5an0": 1796812051054,
-  "https://dev.to/ehtesham_ali_c133648aaac7/i-built-a-product-launch-site-on-cloudflare-workers-nextjs-static-export-heres-what-i-learned-gbb": 1796812051054,
-  "https://dev.to/ginigenai_hp_0ae441ead91f/the-log-said-localhost-the-socket-said-0000-how-mobile-mcps-http-mode-exposed-every-tool-to-728": 1796812051054,
-  "https://dev.to/hpoyrazk/durable-workflows-in-nodejs-with-hono-or-express-908": 1796812051054,
-  "https://dev.to/callmacy/phone-number-validation-done-right-e164-carrier-lookup-and-line-types-2fb0": 1796812051054,
   "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": 1796910381102,
   "https://huggingface.co/blog/qvac/transcribepsy2": 1796910381102,
   "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": 1796910381102,
@@ -131,5 +122,14 @@
   "https://dev.to/anee_dev/supabase-storage-in-nextjs-test-the-file-boundary-before-issuing-signed-urls-m86": 1798003385519,
   "https://dev.to/mohdzakirhassan/building-a-multi-agent-system-with-nodejs-orchestrator-workers-and-guardrails-2fa0": 1798003385519,
   "https://dev.to/thalynrift3485/nodejs-saas-account-login-session-creation-through-server-ownership-checks-2g1m": 1798003385519,
-  "https://dev.to/getitsms_official/building-a-whatsapp-flows-data-endpoint-in-typescript-encryption-screen-routing-and-local-testing-4hhg": 1798003385519
+  "https://dev.to/getitsms_official/building-a-whatsapp-flows-data-endpoint-in-typescript-encryption-screen-routing-and-local-testing-4hhg": 1798003385519,
+  "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": 1798090136594,
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up": 1798090136594,
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": 1798090136594,
+  "https://dev.to/manhminno/your-auth-check-is-in-the-code-it-still-lets-everyone-in-six-ways-an-api-route-fails-open-15ie": 1798090136594,
+  "https://dev.to/zzskm/font-optimization-on-a-multilingual-nextjs-site-getting-the-korean-font-off-english-pages-1ng5": 1798090136594,
+  "https://dev.to/igorbushman/404-on-page-refresh-in-a-react-app-on-vercel-or-netlify-fix-48hl": 1798090136594,
+  "https://dev.to/harsh_navadiya/apple-just-fixed-a-certificate-check-in-ios-heres-how-to-find-the-same-mistake-in-your-nodejs-4ca6": 1798090136594,
+  "https://dev.to/harsh_navadiya/xbox-sign-in-was-down-for-about-6-hours-heres-how-to-keep-your-users-signed-in-when-your-login-33lp": 1798090136594,
+  "https://dev.to/onepassapps_42c45928e2170/a-pasted-po-number-looks-identical-but-trim-leaves-a-hidden-character-13ob": 1798090136594
 }
