@@ -1,13 +1,4 @@
 {
-  "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": 1796910381102,
-  "https://huggingface.co/blog/qvac/transcribepsy2": 1796910381102,
-  "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": 1796910381102,
-  "https://dev.to/nandot12/agent-skills-for-nextjs-16-one-install-for-claude-code-codex-and-cursor-and-a-skillmd-i-tested-48pf": 1796910381102,
-  "https://dev.to/aadixc0de/ai-sdk-elements-is-deprecated-heres-what-that-means-for-your-ai-product-28k6": 1796910381102,
-  "https://dev.to/thegdsks/deploy-a-nextjs-app-on-your-own-server-a-self-hosted-vercel-alternative-11ip": 1796910381102,
-  "https://dev.to/gnawky/mongodb-780-fixes-an-srv-redirect-and-a-timeoutms-data-leak-35g8": 1796910381102,
-  "https://dev.to/omar_alrudaini_7a7a615750/5-ways-a-crypto-payment-poller-loses-or-double-counts-money-and-40-lines-that-dont-26jf": 1796910381102,
-  "https://dev.to/reign_97582df3b40fd873fb2/migrating-off-the-sms-activate-api-a-checklist-and-a-working-nodejs-client-112o": 1796910381102,
   "https://huggingface.co/blog/hf-s3ream": 1796998610765,
   "https://huggingface.co/blog/training-swarms-part-2": 1796998610765,
   "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": 1796998610765,
@@ -131,5 +122,14 @@
   "https://dev.to/igorbushman/404-on-page-refresh-in-a-react-app-on-vercel-or-netlify-fix-48hl": 1798090136594,
   "https://dev.to/harsh_navadiya/apple-just-fixed-a-certificate-check-in-ios-heres-how-to-find-the-same-mistake-in-your-nodejs-4ca6": 1798090136594,
   "https://dev.to/harsh_navadiya/xbox-sign-in-was-down-for-about-6-hours-heres-how-to-keep-your-users-signed-in-when-your-login-33lp": 1798090136594,
-  "https://dev.to/onepassapps_42c45928e2170/a-pasted-po-number-looks-identical-but-trim-leaves-a-hidden-character-13ob": 1798090136594
+  "https://dev.to/onepassapps_42c45928e2170/a-pasted-po-number-looks-identical-but-trim-leaves-a-hidden-character-13ob": 1798090136594,
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": 1798175513918,
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": 1798175513918,
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": 1798175513918,
+  "https://dev.to/karataevdaniil/one-listing-edit-was-re-rendering-300-pages-of-our-nextjs-site-4ooj": 1798175513918,
+  "https://dev.to/platform_vigebit/why-ai-coding-agents-leak-api-keys-and-how-artifact-first-deployment-fixes-it-4h4": 1798175513918,
+  "https://dev.to/quietorbit/how-i-built-20-zero-upload-svg-dxf-stl-3mf-tools-in-nextjs-100-browser-local-5bmo": 1798175513918,
+  "https://dev.to/ricco020/nodejs-22-reaches-end-of-life-on-30-april-2027-which-version-to-run-now-and-a-20-line-ci-check-3apk": 1798175513918,
+  "https://dev.to/bartholomewvance6831/document-embedding-upsert-for-search-keeping-tenant-retrieval-results-isolated-in-nodejs-2hp": 1798175513918,
+  "https://dev.to/robert_screenshotrender/auditing-http-security-headers-and-tls-certificates-in-ci-with-nodejs-3m9c": 1798175513918
 }
