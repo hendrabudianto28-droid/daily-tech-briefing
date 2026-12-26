@@ -1,13 +1,4 @@
 {
-  "https://huggingface.co/blog/hf-s3ream": 1796998610765,
-  "https://huggingface.co/blog/training-swarms-part-2": 1796998610765,
-  "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": 1796998610765,
-  "https://dev.to/zeeshansardar08/nextjs-patch-day-on-15-december-ship-the-security-release-in-one-day-9nd": 1796998610765,
-  "https://dev.to/codefromscratch/rate-limiting-your-nextjs-api-before-you-need-it-3m8j": 1796998610765,
-  "https://dev.to/nandot12/track-clicks-from-server-components-in-nextjs-16-data-attributes-one-listener-and-5-traps-i-30e0": 1796998610765,
-  "https://dev.to/dev-sahadat/reject-oversized-images-from-the-first-64-kb-with-sharp-metadata-5bml": 1796998610765,
-  "https://dev.to/yashrajcloud/try-workerzero-an-open-source-gateway-for-ai-agent-tools-4cm8": 1796998610765,
-  "https://dev.to/gautam_govind_e996faf2549/your-webhook-returned-200-ok-so-why-is-the-database-row-missing-28ai": 1796998610765,
   "https://openai.com/index/introducing-gpt-6-3-astra": 1797084558002,
   "https://www.danshapiro.com/blog/2026/12/search-smuggling": 1797084558002,
   "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 1797084558002,
@@ -131,5 +122,13 @@
   "https://dev.to/quietorbit/how-i-built-20-zero-upload-svg-dxf-stl-3mf-tools-in-nextjs-100-browser-local-5bmo": 1798175513918,
   "https://dev.to/ricco020/nodejs-22-reaches-end-of-life-on-30-april-2027-which-version-to-run-now-and-a-20-line-ci-check-3apk": 1798175513918,
   "https://dev.to/bartholomewvance6831/document-embedding-upsert-for-search-keeping-tenant-retrieval-results-isolated-in-nodejs-2hp": 1798175513918,
-  "https://dev.to/robert_screenshotrender/auditing-http-security-headers-and-tls-certificates-in-ci-with-nodejs-3m9c": 1798175513918
+  "https://dev.to/robert_screenshotrender/auditing-http-security-headers-and-tls-certificates-in-ci-with-nodejs-3m9c": 1798175513918,
+  "https://dev.to/hab_16/why-i-replaced-html2canvas-with-pure-vector-jspdf-in-my-react-tailwind-v4-app-343n": 1798261782240,
+  "https://dev.to/snapapp/toast-ui-image-editor-is-archived-39k-weekly-downloads-what-breaks-in-react-1819-how-to-55pi": 1798261782240,
+  "https://dev.to/riverbuilds/building-a-zero-tracker-zero-xfo-embeddable-architectural-svg-calculator-in-nextjs-static-export-7": 1798261782240,
+  "https://dev.to/heyapoyo/how-to-let-an-ai-agent-issue-refunds-without-letting-it-be-talked-into-one-1658": 1798261782240,
+  "https://dev.to/ishank-dev/gemini-helium-vs-gemini-4-hydrogen-i-tested-googles-token-and-cost-claims-on-typescript-14de": 1798261782240,
+  "https://dev.to/hayessterling2614/typed-chatbot-response-streams-recover-valid-json-before-fintech-review-commit-36fc": 1798261782240,
+  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": 1798261782240,
+  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": 1798261782240
 }
