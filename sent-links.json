@@ -1,13 +1,4 @@
 {
-  "https://openai.com/index/introducing-gpt-6-3-astra": 1797084558002,
-  "https://www.danshapiro.com/blog/2026/12/search-smuggling": 1797084558002,
-  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 1797084558002,
-  "https://dev.to/nandot12/lighthouse-13-on-a-nextjs-16-landing-page-8-fixes-i-measured-and-1-flag-that-made-it-worse-4ll2": 1797084558002,
-  "https://dev.to/vousmeevoyez/what-a-mib-costs-on-cloudflare-workers-about-100-to-200-ms-after-every-deploy-28hm": 1797084558002,
-  "https://dev.to/nwankwo_ernestonyebuchi_/gdpr-compliant-image-processing-in-the-browser-web-workers-g12": 1797084558002,
-  "https://dev.to/tabishhassan5121472/argon2-vs-bcrypt-tested-owasps-minimums-differ-17x-and-bcrypt-ignores-byte-73-acg": 1797084558002,
-  "https://dev.to/autocatsol/the-same-jwt-decodes-in-node-and-throws-in-the-browser-padding-alphabet-and-the-three-characters-20eo": 1797084558002,
-  "https://dev.to/tom_8d160ea57bf5c0395981d/a-file-read-stream-includes-its-end-byte-when-you-request-a-range-54la": 1797084558002,
   "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 1797164891000,
   "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": 1797164891000,
   "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": 1797164891000,
@@ -130,5 +121,13 @@
   "https://dev.to/ishank-dev/gemini-helium-vs-gemini-4-hydrogen-i-tested-googles-token-and-cost-claims-on-typescript-14de": 1798261782240,
   "https://dev.to/hayessterling2614/typed-chatbot-response-streams-recover-valid-json-before-fintech-review-commit-36fc": 1798261782240,
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": 1798261782240,
-  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": 1798261782240
+  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": 1798261782240,
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": 1798347381939,
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbot-abandon-safe-medical-advice-when-users-push-back": 1798347381939,
+  "https://dev.to/cuelark/claude-opus-56-in-a-react-chat-thinking-summaries-no-longer-stream-57ei": 1798347381939,
+  "https://dev.to/quietorbit/how-i-built-6-zero-latency-renovation-calculators-downloadable-svg-floor-plans-in-nextjs-15-18cd": 1798347381939,
+  "https://dev.to/nexiun_dev/6-real-nextjs-next-intl-seo-bugs-that-were-hiding-my-saas-from-google-and-ai-search-1a78": 1798347381939,
+  "https://dev.to/loganpierce2073/how-to-stream-typed-chatbot-responses-in-nodejs-and-recover-valid-json-1ofb": 1798347381939,
+  "https://dev.to/zzhon_xe/why-ai-object-removal-leaves-halos-5-mask-bugs-we-fixed-in-production-379e": 1798347381939,
+  "https://dev.to/rajan_elangovan_5f24de9a5/the-api-cursor-that-never-ended-five-exits-for-a-pagination-loop-4jfo": 1798347381939
 }
