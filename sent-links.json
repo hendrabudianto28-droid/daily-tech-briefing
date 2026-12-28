@@ -1,13 +1,4 @@
 {
-  "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 1797164891000,
-  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": 1797164891000,
-  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": 1797164891000,
-  "https://dev.to/gowayfind/test-the-fetch-options-your-static-route-actually-sends-d33": 1797164891000,
-  "https://dev.to/sherotree/give-the-agent-the-existing-date-picker-not-a-homemade-calendar-grid-14p": 1797164891000,
-  "https://dev.to/snauzkd/show-dev-i-built-an-open-source-nextjs-15-directory-starter-powered-by-a-single-google-sheet-mit-4idc": 1797164891000,
-  "https://dev.to/manadgertech/mastra-workers-agent-work-that-survives-a-restart-2ad3": 1797164891000,
-  "https://dev.to/yehiaalzayet/settimeout-drift-20-ticks-of-50-ms-took-1400-ms-8lc": 1797164891000,
-  "https://dev.to/vikashkrpal/test-robotstxt-in-ci-a-dependency-free-node-script-that-fails-when-a-rule-blocks-a-page-you-need-dm6": 1797164891000,
   "https://api-docs.deepseek.com/zh-cn/updates": 1797254014068,
   "https://dev.to/jon_bonnette_884670c834b5/http-524-truncated-json-and-hidden-token-bloat-debugging-cyber-suffixes-vs-uncensored--9ff": 1797254014068,
   "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety": 1797254014068,
@@ -129,5 +120,14 @@
   "https://dev.to/nexiun_dev/6-real-nextjs-next-intl-seo-bugs-that-were-hiding-my-saas-from-google-and-ai-search-1a78": 1798347381939,
   "https://dev.to/loganpierce2073/how-to-stream-typed-chatbot-responses-in-nodejs-and-recover-valid-json-1ofb": 1798347381939,
   "https://dev.to/zzhon_xe/why-ai-object-removal-leaves-halos-5-mask-bugs-we-fixed-in-production-379e": 1798347381939,
-  "https://dev.to/rajan_elangovan_5f24de9a5/the-api-cursor-that-never-ended-five-exits-for-a-pagination-loop-4jfo": 1798347381939
+  "https://dev.to/rajan_elangovan_5f24de9a5/the-api-cursor-that-never-ended-five-exits-for-a-pagination-loop-4jfo": 1798347381939,
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": 1798435654301,
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": 1798435654301,
+  "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": 1798435654301,
+  "https://dev.to/no_by/useeffect-cleanup-why-your-websocket-survives-unmount-without-it-react-question-2d4n": 1798435654301,
+  "https://dev.to/rajan_elangovan_5f24de9a5/await-import-passed-every-check-and-still-broke-the-download-button-5kg": 1798435654301,
+  "https://dev.to/devang100/502-bad-gateway-in-nginx-fixes-for-nextjs-pm2-and-docker-38mn": 1798435654301,
+  "https://dev.to/hans_c/vercel-ai-sdk-sent-my-text-request-why-did-the-tool-call-never-leave-node-4mf7": 1798435654301,
+  "https://dev.to/rhysfalconer159/nodejs-login-risk-three-ownership-checks-for-saas-record-lists-43m4": 1798435654301,
+  "https://dev.to/onepassapps_42c45928e2170/a-course-code-named-tostring-is-counted-as-already-completed-3edp": 1798435654301
 }
