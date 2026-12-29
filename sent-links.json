@@ -1,13 +1,4 @@
 {
-  "https://api-docs.deepseek.com/zh-cn/updates": 1797254014068,
-  "https://dev.to/jon_bonnette_884670c834b5/http-524-truncated-json-and-hidden-token-bloat-debugging-cyber-suffixes-vs-uncensored--9ff": 1797254014068,
-  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety": 1797254014068,
-  "https://dev.to/nandot12/deploy-a-nextjs-16-static-export-to-netlify-redirects-headers-and-a-real-404-6-traps-i-tested-3205": 1797254014068,
-  "https://dev.to/reggiepdev/lock-down-a-nextjs-headless-cms-site-for-0-strict-csp-frame-ancestors-spoof-proof-ip-rate-1bpl": 1797254014068,
-  "https://dev.to/anders_lee_28dbcc2fd8e034/a-cookie-cut-at-255-characters-took-down-pages-in-my-nextjs-app-but-only-for-some-cyrillic-links-1o": 1797254014068,
-  "https://dev.to/zsjd666/make-your-ai-api-client-survive-real-networks-timeouts-retries-rate-limits-and-circuit-breakers-136j": 1797254014068,
-  "https://dev.to/sunnatulla_dev/serializable-plan-limits-turned-away-16-of-20-new-users-on-an-empty-table-2h16": 1797254014068,
-  "https://dev.to/daniel_pertu/a-chargeback-is-not-a-refund-our-commission-reversal-only-listened-for-one-of-the-two-stripe-events-2gil": 1797254014068,
   "https://openai.com/index/dynamic-weird-machine-programming": 1797361214098,
   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797361214098,
   "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1797361214098,
@@ -129,5 +120,14 @@
   "https://dev.to/devang100/502-bad-gateway-in-nginx-fixes-for-nextjs-pm2-and-docker-38mn": 1798435654301,
   "https://dev.to/hans_c/vercel-ai-sdk-sent-my-text-request-why-did-the-tool-call-never-leave-node-4mf7": 1798435654301,
   "https://dev.to/rhysfalconer159/nodejs-login-risk-three-ownership-checks-for-saas-record-lists-43m4": 1798435654301,
-  "https://dev.to/onepassapps_42c45928e2170/a-course-code-named-tostring-is-counted-as-already-completed-3edp": 1798435654301
+  "https://dev.to/onepassapps_42c45928e2170/a-course-code-named-tostring-is-counted-as-already-completed-3edp": 1798435654301,
+  "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": 1798526002631,
+  "https://github.com/LayoutXML/Umber-Finch-check": 1798526002631,
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": 1798526002631,
+  "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l": 1798526002631,
+  "https://dev.to/jsmanifest/typescript-ts-expect-error-vs-ts-ignore-in-2027-which-suppression-comment-you-should-44pp": 1798526002631,
+  "https://dev.to/jsmanifest/nodejs-24-fetch-with-undici-7-what-changed-in-the-default-http-client-and-why-interceptors-4i4h": 1798526002631,
+  "https://dev.to/aistackguide/your-state-file-is-empty-because-writeFile-truncates-first-2pha": 1798526002631,
+  "https://dev.to/himanshu_lavaniya_64d72bf/how-to-build-account-deletion-for-a-mobile-app-backend-uk-gdpr-friendly-12g0": 1798526002631,
+  "https://dev.to/nicodemuschristensen2675/how-to-check-private-stored-file-metadata-and-existence-in-nodejs-and-tenant-boundaries-3ogk": 1798526002631
 }
