@@ -1,11 +1,4 @@
 {
-  "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": 1797568763228,
-  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it": 1797568763228,
-  "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china": 1797568763228,
-  "https://dev.to/manhminno/nextjs-just-said-proxy-is-not-an-authorization-boundary-here-is-how-to-find-the-routes-that-4bpk": 1797568763228,
-  "https://dev.to/viveks0530/server-or-client-component-a-checklist-for-the-nextjs-app-router-2967": 1797568763228,
-  "https://dev.to/guiadeti/nodejs-26151-corrige-a-cve-2026-143945-no-jsonparse-1d84": 1797568763228,
-  "https://dev.to/hasproxy/building-a-zero-dependency-stdio-mcp-server-for-proxy-diagnostics-geo-routing-5355": 1797568763228,
   "https://www.anthropic.com/news/expanding-safeguards-ai-research": 1797654722590,
   "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension": 1797654722590,
   "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc": 1797654722590,
@@ -120,5 +113,14 @@
   "https://dev.to/rajan_elangovan_5f24de9a5/why-page-translation-crashes-your-react-app-with-a-failing-test-nei": 1798695728599,
   "https://dev.to/keralpatel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml-kem-key-exchange-4i0i": 1798695728599,
   "https://dev.to/rajiv_me/30-fixes-to-secure-your-web-app-against-ai-attackers-3bn0": 1798695728599,
-  "https://dev.to/adalbertcross4085/nodejs-collaborative-app-issue-scoped-realtime-connection-tokens-or-webrtc-for-channel-reconnects-5bi6": 1798695728599
+  "https://dev.to/adalbertcross4085/nodejs-collaborative-app-issue-scoped-realtime-connection-tokens-or-webrtc-for-channel-reconnects-5bi6": 1798695728599,
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": 1798783021868,
+  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": 1798783021868,
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": 1798783021868,
+  "https://dev.to/indexlint/the-hidden-spa-soft-404-bug-breaking-llmstxt-on-nextjs-vercel-cloudflare-and-how-to-catch-it-59f2": 1798783021868,
+  "https://dev.to/clip2playable/ga4-is-blind-to-ai-crawlers-heres-how-i-logged-2400-chatgpt-perplexity-bot-hits-in-1-line-54dl": 1798783021868,
+  "https://dev.to/nasrdev/how-i-built-a-sub-second-bilingual-enar-rtl-website-with-react-19-vite-ssr-prerendering-and-2hp5": 1798783021868,
+  "https://dev.to/starspiregavren48/9-ways-to-store-user-uploaded-documents-backend-database-choices-for-large-files-5g12": 1798783021868,
+  "https://dev.to/bytegenie/nodejs-interview-questions-for-mern-developers-2027-event-loop-races-streams-jwt-and-scaling-5h6k": 1798783021868,
+  "https://dev.to/jinrov72/4-silent-false-pass-bugs-i-caught-auditing-my-own-pre-release-cli-28h0": 1798783021868
 }
