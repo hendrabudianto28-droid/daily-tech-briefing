@@ -1,13 +1,4 @@
 {
-  "https://www.anthropic.com/news/expanding-safeguards-ai-research": 1797654722590,
-  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension": 1797654722590,
-  "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc": 1797654722590,
-  "https://dev.to/phuongto/middleware-is-not-an-authorization-boundary-reading-the-nextjs-december-2026-security-release-44hi": 1797654722590,
-  "https://dev.to/aastha_agnihotri/how-we-served-accept-textmarkdown-in-nextjs-16-for-ai-agents-100100-is-agentic-2cl6": 1797654722590,
-  "https://dev.to/riaj53/why-opengraph-link-previews-break-on-whatsapp-x-linkedin-2026-size-guide-free-og-studio-236n": 1797654722590,
-  "https://dev.to/starspiregavren48/nodejs-export-consent-with-4-audit-gates-per-category-data-checks-17nn": 1797654722590,
-  "https://dev.to/donovanpierce4012/how-to-verify-saas-account-email-ownership-in-nodejs-settings-1672": 1797654722590,
-  "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way": 1797654722590,
   "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026": 1797740188540,
   "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": 1797740188540,
   "https://github.com/the-shop/mitnc": 1797740188540,
@@ -122,5 +113,14 @@
   "https://dev.to/nasrdev/how-i-built-a-sub-second-bilingual-enar-rtl-website-with-react-19-vite-ssr-prerendering-and-2hp5": 1798783021868,
   "https://dev.to/starspiregavren48/9-ways-to-store-user-uploaded-documents-backend-database-choices-for-large-files-5g12": 1798783021868,
   "https://dev.to/bytegenie/nodejs-interview-questions-for-mern-developers-2027-event-loop-races-streams-jwt-and-scaling-5h6k": 1798783021868,
-  "https://dev.to/jinrov72/4-silent-false-pass-bugs-i-caught-auditing-my-own-pre-release-cli-28h0": 1798783021868
+  "https://dev.to/jinrov72/4-silent-false-pass-bugs-i-caught-auditing-my-own-pre-release-cli-28h0": 1798783021868,
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": 1798867693541,
+  "https://arxiv.org/abs/2612.49265": 1798867693541,
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": 1798867693541,
+  "https://dev.to/aleksandrastafev/multi-currency-price-switcher-in-nextjs-app-router-without-breaking-isr-or-hydration-1ne9": 1798867693541,
+  "https://dev.to/sidhantpande222/three-small-apps-instead-of-one-big-one-how-i-organised-the-niolearn-platform-24o9": 1798867693541,
+  "https://dev.to/developervijay7/laravel-nextjs-in-production-where-each-one-earns-its-place-34d6": 1798867693541,
+  "https://dev.to/marencrest5138/nodejs-invoice-access-switch-api-credentials-through-runtime-configuration-without-deployment-1li1": 1798867693541,
+  "https://dev.to/krishnacyber/log-every-api-call-in-nodejs-without-slowing-it-down-2if2": 1798867693541,
+  "https://dev.to/grahamprice3746/nodejs-saas-account-email-ownership-change-confirm-control-before-captcha-gated-signup-54fp": 1798867693541
 }
